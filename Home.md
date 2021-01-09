@@ -4,7 +4,7 @@ Landing Page
 
 Sign UP:
 
-https://user-images.githubusercontent.com/50834319/104107633-c6b90480-52e3-11eb-9279-f8441a3fd898.PNG
+![Signup page](https://user-images.githubusercontent.com/50834319/104107633-c6b90480-52e3-11eb-9279-f8441a3fd898.PNG)
 
 Login:
 
