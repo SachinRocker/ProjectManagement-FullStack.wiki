@@ -16,3 +16,10 @@ Invalid Login
 
 ![Login page](https://user-images.githubusercontent.com/50834319/104107645-d8021100-52e3-11eb-8f63-126345032349.PNG)
 
+Project Dashboard:
+
+![Project page](https://user-images.githubusercontent.com/50834319/104114391-effc8380-5329-11eb-97aa-f75f3ff5bdc2.png)
+
+Backlog-tasks:
+![Project page](https://user-images.githubusercontent.com/50834319/104114445-8b8df400-532a-11eb-9534-326f2f4527b7.png)
+
